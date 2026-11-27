@@ -1,6 +1,11 @@
 # Cortical-Aging-Atlas
 A surface area aging atlas for healthy middle-aged and elderly populations
 
+# Citation
+
+If you use this atlas, please cite:
+
+Chen X, Yan W, Su S, Zhuang M, Wang H, Zhang S. Atlas of Brain Aging Derived from Cortical Surface Area Changes. Journal of Neuroscience. 2026;46(33):e2248252026. doi:10.1523/JNEUROSCI.2248-25.2026
 
 ## Atlas
 <img width="2458" height="950" alt="atlas" src="https://github.com/user-attachments/assets/7af89730-acf7-42a5-bf82-2d2387fb5d56" />
